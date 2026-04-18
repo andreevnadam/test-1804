@@ -21,7 +21,7 @@ public class Main {
 
         //task3
         var dog3 = dog2 - 3.5;
-        var cat3 = cat2 + -1.6;
+        var cat3 = cat2 - 1.6;
         var paper3 = paper2 - 7639;
 
         System.out.println("Task 3: " + dog3 + ", " + cat3 + ", " + paper3 + ".");
@@ -86,6 +86,7 @@ public class Main {
                 " часов работы может " +
                 "быть поделено между сотрудниками");
 
+        System.out.println("Чтобы было: " + currentWorkingHours);
     }
 }
 

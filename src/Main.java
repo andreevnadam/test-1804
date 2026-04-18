@@ -87,6 +87,7 @@ public class Main {
                 "быть поделено между сотрудниками");
 
         System.out.println("Чтобы было: " + currentWorkingHours);
+
     }
 }
 
